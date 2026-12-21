@@ -13,14 +13,14 @@
     <img alt="Chrome Web Store" src="https://img.shields.io/chrome-web-store/v/lbnkfmnolbefifdccejjijdgdipnfaib?label=Chrome%20Web%20Store" />
   </a>
   <a href="https://github.com/RawLens/rawlens/blob/master/LICENSE">
-    <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg" />
+    <img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" />
   </a>
   <a href="https://rawlens.github.io/rawlens/">
     <img alt="Website" src="https://img.shields.io/badge/website-rawlens.github.io-1f6feb" />
   </a>
 </p>
 
-RawLens is an open-source Chrome extension for developers who inspect raw API responses, production
+RawLens is a Chrome extension for developers who inspect raw API responses, production
 logs, webhook payloads, copied debug output, selected DOM text, page source, and source-like files in
 the browser.
 
@@ -252,4 +252,5 @@ The most useful reports include:
 
 ## License
 
-RawLens is released under the [MIT License](./LICENSE).
+RawLens is licensed under [MITNC-1.0](./LICENSE). The upstream code by Michael Xieyang Liu
+retains its [MIT license](./THIRD_PARTY_NOTICES.md).
