@@ -1,6 +1,6 @@
 # Support
 
-RawLens is an open-source project maintained in public on GitHub.
+RawLens is maintained publicly on GitHub.
 
 ## Where To Get Help
 

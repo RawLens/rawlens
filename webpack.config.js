@@ -77,6 +77,8 @@ const options = {
     new webpack.EnvironmentPlugin(['NODE_ENV']),
     new CopyWebpackPlugin({
       patterns: [
+        { from: 'LICENSE' },
+        { from: 'THIRD_PARTY_NOTICES.md' },
         {
           from: 'src/manifest.json',
           to: path.join(__dirname, 'build'),

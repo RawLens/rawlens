@@ -36,8 +36,8 @@ Common use cases:
 - Opening YAML, JSON, JavaScript, CSS, Markdown, SQL, patch, and diff files.
 - Formatting logs from a selected page element or clipboard.
 
-RawLens is open source and MIT licensed:
-https://github.com/RawLens/rawlens
+RawLens source is available under MITNC-1.0.
+https://github.com/RawLens/rawlens/blob/master/LICENSE
 
 ## Screenshot Plan
 
@@ -68,7 +68,7 @@ No server. No tracking. Your logs and source text stay in your browser.
 
 ## Launch Post: Short
 
-I built RawLens, an open-source Chrome extension for inspecting raw logs and source-like text in the browser.
+I built RawLens, a Chrome extension for inspecting raw logs and source-like text in the browser.
 
 It pretty-prints JSON error payloads, renders ANSI colors from CI output, formats YAML/JS/CSS/HTML/Markdown/SQL/diffs,
 supports shortcuts and context menu actions, and keeps a local history of recent views.
@@ -84,7 +84,7 @@ https://github.com/RawLens/rawlens
 I often open raw logs, API responses, or CI output in Chrome and end up copying them into a formatter just to make them
 readable. I built RawLens to make that flow faster.
 
-It is a small open-source Chrome extension that:
+It is a small Chrome extension that:
 
 - Pretty-prints raw JSON, including error stack traces and escaped newlines.
 - Renders ANSI terminal colors from CI/build logs.
